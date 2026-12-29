@@ -1,10 +1,16 @@
 # atlas-028-chowkick
 
-Circuit-modeled vintage kick drum synthesizer
+**Deep strike** · Tune the attack and resonance of a synthesized kick.
+
+![Atlas 028 Deep strike CLAP editor with Punch, Fall, Decay and Clip controls](docs/screenshot.png)
+
+[More in Drums and beats](https://github.com/offlineartisan/gedk-atlas#drums-and-beats) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [Chowdhury-DSP/ChowKick](https://github.com/Chowdhury-DSP/ChowKick) (BSD-3-Clause) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Circuit-modeled vintage kick drum synthesizer
 
 ## Download (Linux & macOS CLAP)
 
