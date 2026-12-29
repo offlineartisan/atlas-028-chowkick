@@ -2,13 +2,13 @@
 
 **Deep strike** · Tune the attack and resonance of a synthesized kick.
 
-![Atlas 028 Deep strike CLAP editor with Punch, Fall, Decay and Clip controls](docs/screenshot.png)
+![Atlas 028 Deep strike Japanese Industrial CLAP editor with Punch, Fall, Decay and Clip controls](docs/screenshot.png)
 
 [More in Drums and beats](https://github.com/offlineartisan/gedk-atlas#drums-and-beats) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
-Built from [Chowdhury-DSP/ChowKick](https://github.com/Chowdhury-DSP/ChowKick) (BSD-3-Clause) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+Built from [Chowdhury-DSP/ChowKick](https://github.com/Chowdhury-DSP/ChowKick) (BSD-3-Clause) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Japanese Industrial UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
 
 Upstream project description — Circuit-modeled vintage kick drum synthesizer
 
@@ -19,16 +19,20 @@ Prebuilt CLAP binaries are published on the [Releases](https://github.com/offlin
 - **Linux (`x86_64`)**: `atlas-028-chowkick-linux-x86_64.clap.tar.gz` — extract `atlas-028-chowkick.clap` to `~/.clap/`
 - **macOS (`arm64`)**: `atlas-028-chowkick-macos-arm64.clap.tar.gz` — extract `atlas-028-chowkick.clap` bundle to `~/Library/Audio/Plug-Ins/CLAP/`
 
+## Editor
+
+The **Japanese Industrial** panel uses GEDK’s native controls. Drag vertically to adjust a macro, hold Shift for finer changes, scroll to step, or right-click to restore its default.
+
 ## Build from Source
 
-Requires Rust (edition 2024) and [GEDK](https://github.com/offlineartisan/gedk):
+Use Rust 1.95+ and the [Atlas build kit](https://github.com/offlineartisan/gedk-atlas/tree/6544bfecb5038a3be0ee7e4e5ea670ba800785c5/build-kit) for the matching GEDK controls, DSP and fonts. From this checkout, run
 
 ```bash
-ATLAS_DEVICE_ID=28 cargo build --release --no-default-features --features clap
+git clone --depth 1 https://github.com/offlineartisan/gedk-atlas.git ../gedk-atlas
+bash ../gedk-atlas/build-kit/build.sh .
 ```
 
-On Linux, copy `target/release/libatlas_028_chowkick.so` to `atlas-028-chowkick.clap`.
-On macOS, package `target/release/libatlas_028_chowkick.dylib` into `atlas-028-chowkick.clap/Contents/MacOS/atlas-028-chowkick`.
+The native CLAP file or Apple Silicon bundle is written to `dist/`. Mac builds are ad hoc signed.
 
 ## Built With
 

@@ -1,6 +1,6 @@
 [package]
 name = "atlas-028-chowkick"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Circuit-modeled vintage kick drum synthesizer"
